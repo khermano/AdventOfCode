@@ -72,8 +72,6 @@ Analyze your map of all the trees in the area. How many squares does the map con
 
 Your puzzle answer was 327.
 
-The first half of this puzzle is complete! It provides one gold star: *
-
 --- Part Two ---
 As you're finishing your analysis, one of the Elves points out that the local afforestation protocols don't actually require that the trees be planted in a grid-aligned way. The resulting squares might be rotated!
 
@@ -135,9 +133,12 @@ This map contains 196 squares:
 #######
 Analyze your map again. Allowing for rotated squares, how many squares does the map contain?
 
-Answer: 
- 
+Your puzzle answer was 1242.
 
-Although it hasn't changed, you can still get your puzzle input.
+Both parts of this puzzle are complete! They provide two gold stars: **
+
+At this point, you should return to your Advent calendar and try another puzzle.
+
+If you still want to see it, you can get your puzzle input.
 
 You can also [Share] this puzzle.
